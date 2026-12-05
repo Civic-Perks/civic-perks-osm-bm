@@ -1,0 +1,38 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BM",
+  "name": "Bermuda"
+ },
+ "at": "2026-12-05T08:27:52Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1177,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 1177,
+   "bytes": 92871
+  }
+ ],
+ "bytes": 92871,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 21,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 21,
+    "bytes": 1846
+   }
+  ],
+  "bytes": 1846,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bm",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
