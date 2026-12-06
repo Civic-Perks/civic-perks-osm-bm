@@ -9,5 +9,6 @@ the point, the name and the tag pair that draws it.
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
-`index.json` lists every part with its count and size. The dataset is built from the
+`index.json` lists every part with its count, its size and the latitude band it covers
+(`south`/`north`), so a reader picks the band a street falls in. The dataset is built from the
 country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks repository.
