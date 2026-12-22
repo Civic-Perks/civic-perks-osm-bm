@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BM",
+  "name": "Bermuda"
+ },
+ "at": "2026-12-22T04:09:06Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 622,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 622,
+   "bytes": 84297,
+   "south": 32.2491,
+   "north": 32.3837
+  }
+ ],
+ "bytes": 84297,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 52,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 52,
+    "bytes": 28860
+   }
+  ],
+  "bytes": 28860,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
